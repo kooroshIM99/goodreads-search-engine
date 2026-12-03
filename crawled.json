@@ -1,0 +1,174 @@
+[
+  {
+    "id": 1,
+    "title": "The Lunar Archive",
+    "author": "Synthetic Demo",
+    "rating": 4.0,
+    "description": "A scientist searches an abandoned lunar station for a missing archive and a silent robot.",
+    "genres": [
+      "Science Fiction",
+      "Mystery"
+    ],
+    "characters": [
+      "Mira",
+      "Robot"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Harbor Signals",
+    "author": "Synthetic Demo",
+    "rating": 4.0,
+    "description": "A radio operator follows mysterious ocean signals to a forgotten harbor and a hidden island.",
+    "genres": [
+      "Mystery",
+      "Adventure"
+    ],
+    "characters": [
+      "Nora",
+      "Sailor"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "The Glass Orchard",
+    "author": "Synthetic Demo",
+    "rating": 4.0,
+    "description": "A gardener discovers a magical orchard where glass trees preserve lost memories.",
+    "genres": [
+      "Fantasy"
+    ],
+    "characters": [
+      "Gardener",
+      "Mage"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "A Map of Small Towns",
+    "author": "Synthetic Demo",
+    "rating": 4.0,
+    "description": "A traveler visits quiet towns and learns stories about friendship and family.",
+    "genres": [
+      "Fiction",
+      "Travel"
+    ],
+    "characters": [
+      "Traveler"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Winter Circuit",
+    "author": "Synthetic Demo",
+    "rating": 4.0,
+    "description": "Two engineers build a resilient robot during a winter storm in a remote mountain laboratory.",
+    "genres": [
+      "Science Fiction"
+    ],
+    "characters": [
+      "Engineer",
+      "Robot"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "The Missing Manuscript",
+    "author": "Synthetic Demo",
+    "rating": 4.0,
+    "description": "A librarian and a detective search an old library for a missing manuscript.",
+    "genres": [
+      "Mystery"
+    ],
+    "characters": [
+      "Librarian",
+      "Detective"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Across the Ember Sea",
+    "author": "Synthetic Demo",
+    "rating": 4.0,
+    "description": "A young navigator sails across a dangerous ocean to restore an island lighthouse.",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "characters": [
+      "Navigator",
+      "Captain"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Quiet Mathematics",
+    "author": "Synthetic Demo",
+    "rating": 4.0,
+    "description": "An illustrated introduction to patterns, probability, logic, and mathematical puzzles.",
+    "genres": [
+      "Education",
+      "Mathematics"
+    ],
+    "characters": [
+      "Teacher"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "The Last Green Roof",
+    "author": "Synthetic Demo",
+    "rating": 4.0,
+    "description": "Neighbors create a rooftop garden and rebuild their community after a difficult year.",
+    "genres": [
+      "Fiction"
+    ],
+    "characters": [
+      "Gardener",
+      "Neighbors"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Astronomy at Dawn",
+    "author": "Synthetic Demo",
+    "rating": 4.0,
+    "description": "A practical guide to observing planets, lunar craters, stars, and distant galaxies.",
+    "genres": [
+      "Science",
+      "Astronomy"
+    ],
+    "characters": [
+      "Observer"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "The Clockmaker's River",
+    "author": "Synthetic Demo",
+    "rating": 4.0,
+    "description": "A clockmaker follows a river through a changing city to find a childhood friend.",
+    "genres": [
+      "Fantasy",
+      "Fiction"
+    ],
+    "characters": [
+      "Clockmaker",
+      "Friend"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Forest Field Notes",
+    "author": "Synthetic Demo",
+    "rating": 4.0,
+    "description": "A naturalist documents forest trees, birds, seasons, and the ecology of small habitats.",
+    "genres": [
+      "Nature",
+      "Science"
+    ],
+    "characters": [
+      "Naturalist"
+    ]
+  }
+]

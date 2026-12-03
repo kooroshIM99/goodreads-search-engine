@@ -1,0 +1,374 @@
+{
+    "1": {
+        "id": 1,
+        "title": [
+            "lunar",
+            "archiv"
+        ],
+        "author": [
+            "synthet",
+            "demo"
+        ],
+        "rating": 4.0,
+        "description": [
+            "scientist",
+            "search",
+            "abandon",
+            "lunar",
+            "station",
+            "miss",
+            "archiv",
+            "silent",
+            "robot"
+        ],
+        "genres": [
+            "fiction",
+            "mysteri",
+            "scienc"
+        ],
+        "characters": [
+            "mira",
+            "robot"
+        ]
+    },
+    "2": {
+        "id": 2,
+        "title": [
+            "harbor",
+            "signal"
+        ],
+        "author": [
+            "synthet",
+            "demo"
+        ],
+        "rating": 4.0,
+        "description": [
+            "radio",
+            "oper",
+            "follow",
+            "mysteri",
+            "ocean",
+            "signal",
+            "forgotten",
+            "harbor",
+            "hidden",
+            "island"
+        ],
+        "genres": [
+            "adventur",
+            "mysteri"
+        ],
+        "characters": [
+            "nora",
+            "sailor"
+        ]
+    },
+    "3": {
+        "id": 3,
+        "title": [
+            "glass",
+            "orchard"
+        ],
+        "author": [
+            "synthet",
+            "demo"
+        ],
+        "rating": 4.0,
+        "description": [
+            "garden",
+            "discov",
+            "magic",
+            "orchard",
+            "where",
+            "glass",
+            "tree",
+            "preserv",
+            "lost",
+            "memori"
+        ],
+        "genres": [
+            "fantasi"
+        ],
+        "characters": [
+            "garden",
+            "mage"
+        ]
+    },
+    "4": {
+        "id": 4,
+        "title": [
+            "map",
+            "small",
+            "town"
+        ],
+        "author": [
+            "synthet",
+            "demo"
+        ],
+        "rating": 4.0,
+        "description": [
+            "travel",
+            "visit",
+            "quiet",
+            "town",
+            "learn",
+            "stori",
+            "about",
+            "friendship",
+            "famili"
+        ],
+        "genres": [
+            "fiction",
+            "travel"
+        ],
+        "characters": [
+            "travel"
+        ]
+    },
+    "5": {
+        "id": 5,
+        "title": [
+            "winter",
+            "circuit"
+        ],
+        "author": [
+            "synthet",
+            "demo"
+        ],
+        "rating": 4.0,
+        "description": [
+            "two",
+            "engin",
+            "build",
+            "resili",
+            "robot",
+            "dure",
+            "winter",
+            "storm",
+            "remot",
+            "mountain",
+            "laboratori"
+        ],
+        "genres": [
+            "fiction",
+            "scienc"
+        ],
+        "characters": [
+            "engin",
+            "robot"
+        ]
+    },
+    "6": {
+        "id": 6,
+        "title": [
+            "miss",
+            "manuscript"
+        ],
+        "author": [
+            "synthet",
+            "demo"
+        ],
+        "rating": 4.0,
+        "description": [
+            "librarian",
+            "detect",
+            "search",
+            "old",
+            "librari",
+            "miss",
+            "manuscript"
+        ],
+        "genres": [
+            "mysteri"
+        ],
+        "characters": [
+            "detect",
+            "librarian"
+        ]
+    },
+    "7": {
+        "id": 7,
+        "title": [
+            "across",
+            "ember",
+            "sea"
+        ],
+        "author": [
+            "synthet",
+            "demo"
+        ],
+        "rating": 4.0,
+        "description": [
+            "young",
+            "navig",
+            "sail",
+            "across",
+            "danger",
+            "ocean",
+            "restor",
+            "island",
+            "lighthous"
+        ],
+        "genres": [
+            "adventur",
+            "fantasi"
+        ],
+        "characters": [
+            "captain",
+            "navig"
+        ]
+    },
+    "8": {
+        "id": 8,
+        "title": [
+            "quiet",
+            "mathemat"
+        ],
+        "author": [
+            "synthet",
+            "demo"
+        ],
+        "rating": 4.0,
+        "description": [
+            "illustr",
+            "introduct",
+            "pattern",
+            "probabl",
+            "logic",
+            "mathemat",
+            "puzzl"
+        ],
+        "genres": [
+            "educ",
+            "mathemat"
+        ],
+        "characters": [
+            "teacher"
+        ]
+    },
+    "9": {
+        "id": 9,
+        "title": [
+            "last",
+            "green",
+            "roof"
+        ],
+        "author": [
+            "synthet",
+            "demo"
+        ],
+        "rating": 4.0,
+        "description": [
+            "neighbor",
+            "creat",
+            "rooftop",
+            "garden",
+            "rebuild",
+            "their",
+            "commun",
+            "after",
+            "difficult",
+            "year"
+        ],
+        "genres": [
+            "fiction"
+        ],
+        "characters": [
+            "garden",
+            "neighbor"
+        ]
+    },
+    "10": {
+        "id": 10,
+        "title": [
+            "astronomi",
+            "dawn"
+        ],
+        "author": [
+            "synthet",
+            "demo"
+        ],
+        "rating": 4.0,
+        "description": [
+            "practic",
+            "guid",
+            "observ",
+            "planet",
+            "lunar",
+            "crater",
+            "star",
+            "distant",
+            "galaxi"
+        ],
+        "genres": [
+            "astronomi",
+            "scienc"
+        ],
+        "characters": [
+            "observ"
+        ]
+    },
+    "11": {
+        "id": 11,
+        "title": [
+            "clockmak",
+            "s",
+            "river"
+        ],
+        "author": [
+            "synthet",
+            "demo"
+        ],
+        "rating": 4.0,
+        "description": [
+            "clockmak",
+            "follow",
+            "river",
+            "through",
+            "chang",
+            "citi",
+            "find",
+            "childhood",
+            "friend"
+        ],
+        "genres": [
+            "fantasi",
+            "fiction"
+        ],
+        "characters": [
+            "clockmak",
+            "friend"
+        ]
+    },
+    "12": {
+        "id": 12,
+        "title": [
+            "forest",
+            "field",
+            "note"
+        ],
+        "author": [
+            "synthet",
+            "demo"
+        ],
+        "rating": 4.0,
+        "description": [
+            "naturalist",
+            "document",
+            "forest",
+            "tree",
+            "bird",
+            "season",
+            "ecolog",
+            "small",
+            "habitat"
+        ],
+        "genres": [
+            "natur",
+            "scienc"
+        ],
+        "characters": [
+            "naturalist"
+        ]
+    }
+}
